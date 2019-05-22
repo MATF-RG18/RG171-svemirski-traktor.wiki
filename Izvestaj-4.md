@@ -17,6 +17,7 @@ Trenutak kolizije:
 
 **SLEDECA FAZA:**
 Ovim je zavrsena cela kljucna mehanika igre. Ostalo je jos podesiti tacne parametre bodovanja, prikazivanje rezultata, i neke kozmeticke izmene i dodaci. Lista svih stvari koje su ostale:
+
 **1. Obavezno:**
 * bodovanje
 * prikazivanje rezultata
