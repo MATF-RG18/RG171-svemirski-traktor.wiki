@@ -1,11 +1,15 @@
 ![Drugi skrinsot.](https://raw.githubusercontent.com/MATF-RG18/RG171-svemirski-traktor/master/screenshots/2.png)
 
-URADJENO:
+***
+
+**URADJENO:**
 1. Traktor:
   - iscrtavanje
   - pomeranje
 
-PLAN ZA SLEDECU FAZU:
+***
+
+**PLAN ZA SLEDECU FAZU:**
 1. Staza:
   - iscrtavanje
   - pomeranje traktora do ivice
