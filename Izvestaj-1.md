@@ -1,11 +1,15 @@
 ![Prvi skrinsot.](https://raw.githubusercontent.com/MATF-RG18/RG171-svemirski-traktor/master/screenshots/1.png)
 
-URADJENO:
+***
+
+**URADJENO:**
 1. Kostur aplikacije.
 2. Osnovna podesavanja.
 3. Podesavanje kamere.
 
-PLAN ZA SLEDECU FAZU:
+***
+
+**PLAN ZA SLEDECU FAZU:**
 1. Traktor:
   - iscrtavanje
   - komande za levo-desno
